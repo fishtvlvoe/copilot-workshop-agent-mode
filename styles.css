@@ -15,7 +15,6 @@
 
 body {
   display: flex;
-  align-items: center;
   justify-content: center;
   min-height: 100vh;
   margin: 0;
@@ -28,6 +27,7 @@ body {
 .app {
   width: 100%;
   max-width: 520px;
+  align-self: flex-start;
   padding: 24px;
   background: var(--surface);
   border: 1px solid var(--border);
